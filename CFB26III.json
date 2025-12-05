@@ -1,0 +1,220 @@
+{
+  "FBS": {
+    "conferences": {
+      "SEC": {
+        "teams": [
+          {
+            "name": "Alabama Crimson Tide",
+            "colors": ["Crimson", "White"],
+            "offense_scheme": "Multiple",
+            "defense_scheme": "3-4",
+            "rivalries": ["Auburn Tigers", "LSU Tigers", "Tennessee Volunteers"],
+            "prestige": 97,
+            "notes": "All-time dynasty"
+          },
+          {
+            "name": "Georgia Bulldogs",
+            "colors": ["Red", "Black"],
+            "offense_scheme": "Pro-Style/Zone",
+            "defense_scheme": "3-4",
+            "rivalries": ["Florida Gators", "Auburn Tigers"],
+            "prestige": 96,
+            "notes": ""
+          },
+          {
+            "name": "Texas Longhorns",
+            "colors": ["Burnt Orange", "White"],
+            "offense_scheme": "Air Raid/Spread",
+            "defense_scheme": "4-2-5",
+            "rivalries": ["Oklahoma Sooners", "Texas A&M Aggies"],
+            "prestige": 93,
+            "notes": "Back in SEC 2026"
+          },
+          {
+            "name": "Oklahoma Sooners",
+            "colors": ["Crimson", "Cream"],
+            "offense_scheme": "Spread/Tempo",
+            "defense_scheme": "3-4",
+            "rivalries": ["Texas Longhorns"],
+            "prestige": 91,
+            "notes": "Joined SEC 2026"
+          },
+          {
+            "name": "LSU Tigers",
+            "colors": ["Purple", "Gold"],
+            "offense_scheme": "Multiple",
+            "defense_scheme": "3-4",
+            "rivalries": ["Alabama Crimson Tide"],
+            "prestige": 89,
+            "notes": ""
+          },
+          {
+            "name": "Auburn Tigers",
+            "colors": ["Navy", "Burnt Orange"],
+            "offense_scheme": "Pro-Style/Spread",
+            "defense_scheme": "4-3",
+            "rivalries": ["Alabama Crimson Tide"],
+            "prestige": 85,
+            "notes": ""
+          },
+          {
+            "name": "Florida Gators",
+            "colors": ["Orange", "Blue"],
+            "offense_scheme": "Spread",
+            "defense_scheme": "4-3",
+            "rivalries": ["Georgia Bulldogs", "Florida State Seminoles"],
+            "prestige": 86,
+            "notes": ""
+          },
+          {
+            "name": "Tennessee Volunteers",
+            "colors": ["Orange", "White"],
+            "offense_scheme": "Spread/Tempo",
+            "defense_scheme": "4-2-5",
+            "rivalries": ["Alabama Crimson Tide", "Georgia Bulldogs"],
+            "prestige": 94,
+            "notes": ""
+          },
+          {
+            "name": "Texas A&M Aggies",
+            "colors": ["Maroon", "White"],
+            "offense_scheme": "Pro-Style",
+            "defense_scheme": "4-2-5",
+            "rivalries": ["Texas Longhorns"],
+            "prestige": 80,
+            "notes": ""
+          },
+          {
+            "name": "Ole Miss Rebels",
+            "colors": ["Cardinal", "Navy"],
+            "offense_scheme": "Spread/Pass-Heavy",
+            "defense_scheme": "3-4",
+            "rivalries": ["Mississippi State Bulldogs"],
+            "prestige": 75,
+            "notes": ""
+          },
+          {
+            "name": "Mississippi State Bulldogs",
+            "colors": ["Maroon", "White"],
+            "offense_scheme": "Multiple",
+            "defense_scheme": "3-4",
+            "rivalries": ["Ole Miss Rebels"],
+            "prestige": 68,
+            "notes": ""
+          },
+          {
+            "name": "Arkansas Razorbacks",
+            "colors": ["Cardinal", "White"],
+            "offense_scheme": "Pro-Style",
+            "defense_scheme": "3-4",
+            "rivalries": ["LSU Tigers", "Texas Longhorns"],
+            "prestige": 70,
+            "notes": ""
+          },
+          {
+            "name": "Missouri Tigers",
+            "colors": ["Black", "Gold"],
+            "offense_scheme": "Spread",
+            "defense_scheme": "4-3",
+            "rivalries": [],
+            "prestige": 65,
+            "notes": "auto-filled"
+          },
+          {
+            "name": "South Carolina Gamecocks",
+            "colors": ["Garnet", "Black"],
+            "offense_scheme": "Pro-Style",
+            "defense_scheme": "4-3",
+            "rivalries": ["Clemson Tigers"],
+            "prestige": 68,
+            "notes": ""
+          },
+          {
+            "name": "Kentucky Wildcats",
+            "colors": ["Blue", "White"],
+            "offense_scheme": "Spread",
+            "defense_scheme": "4-3",
+            "rivalries": ["Louisville Cardinals"],
+            "prestige": 62,
+            "notes": ""
+          },
+          {
+            "name": "Vanderbilt Commodores",
+            "colors": ["Black", "Gold"],
+            "offense_scheme": "Pro-Style",
+            "defense_scheme": "4-3",
+            "rivalries": ["Tennessee Volunteers"],
+            "prestige": 48,
+            "notes": ""
+          }
+        ]
+      },
+      "Big Ten": {
+        "teams": [
+          {
+            "name": "Ohio State Buckeyes",
+            "colors": ["Scarlet", "Gray"],
+            "offense_scheme": "Spread/Power",
+            "defense_scheme": "4-3",
+            "rivalries": ["Michigan Wolverines"],
+            "prestige": 95,
+            "notes": ""
+          },
+          {
+            "name": "Michigan Wolverines",
+            "colors": ["Maize", "Blue"],
+            "offense_scheme": "Pro-Style/Run-Heavy",
+            "defense_scheme": "4-3",
+            "rivalries": ["Ohio State Buckeyes"],
+            "prestige": 94,
+            "notes": "2023 National Champions"
+          },
+          {
+            "name": "Penn State Nittany Lions",
+            "colors": ["Blue", "White"],
+            "offense_scheme": "Pro-Style",
+            "defense_scheme": "4-3",
+            "rivalries": ["Ohio State Buckeyes", "Michigan Wolverines"],
+            "prestige": 88,
+            "notes": ""
+          },
+          {
+            "name": "Oregon Ducks",
+            "colors": ["Green", "Yellow"],
+            "offense_scheme": "Spread/Tempo",
+            "defense_scheme": "3-4",
+            "rivalries": ["Washington Huskies"],
+            "prestige": 89,
+            "notes": "Joined Big Ten 2026"
+          },
+          {
+            "name": "USC Trojans",
+            "colors": ["Cardinal", "Gold"],
+            "offense_scheme": "Air Raid",
+            "defense_scheme": "4-3",
+            "rivalries": ["UCLA Bruins", "Notre Dame Fighting Irish"],
+            "prestige": 88,
+            "notes": ""
+          }
+        ]
+      }
+    }
+  },
+  "FCS": {
+    "conferences": {
+      "Missouri Valley Football Conference": {
+        "teams": [
+          {
+            "name": "North Dakota State Bison",
+            "colors": ["Yellow", "Green"],
+            "offense_scheme": "Power Run",
+            "defense_scheme": "4-3",
+            "rivalries": ["South Dakota State Jackrabbits"],
+            "prestige": 92,
+            "notes": "9-time FCS champions"
+          }
+        ]
+      }
+    }
+  }
+}
